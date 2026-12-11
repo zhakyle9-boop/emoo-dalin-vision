@@ -2,6 +2,10 @@
 
 这是一个基于HTML5、CSS3和JavaScript构建的现代化公司官网，用于展示张量空间科技（Tensor Space）的企业智能化解决方案。
 
+## 大林摩托车架视觉检测
+
+[在线工作台](https://zhakyle9-boop.github.io/emoo-dalin-vision/dalin/) · [演示文件](dalin/index.html) · [运行与构建说明](dalin/README.md)
+
 ## 项目结构
 
 ```

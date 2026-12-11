@@ -1,0 +1,44 @@
+.ws-weldstation {color:#282334;background:#fff;border:1px solid #e2dfe8;border-radius:11px;overflow:hidden}
+.weldstation-heading,.weldstation-toolbar,.weldstation-source,.weldstation-evidence{display:flex;justify-content:space-between;align-items:center;gap:14px}
+.weldstation-heading{padding:17px 19px 15px;border-bottom:1px solid #e8e4ed}
+.weldstation-heading h2{font-size:19px;font-weight:680;line-height:1.3;margin:0}
+.weldstation-heading p,.weldstation-evidence p,.weldstation-cues p,.weldstation-hint{font-size:12px;line-height:1.6;margin:4px 0 0;color:#675f70}
+.weldstation-duration,.weldstation-cues time,.weldstation-toolbar b{font-variant-numeric:tabular-nums}
+.weldstation-duration{color:#655d71;font-size:12px;white-space:nowrap}
+.weldstation-grid{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(205px,.85fr);gap:16px;padding:16px 18px}
+.weldstation-film{min-width:0}
+.weldstation-monitor{width:100%;aspect-ratio:16/9;min-height:200px;position:relative;background:#20232c;border-radius:7px;overflow:hidden}
+.weldstation-frame,.weldstation-frame iframe,.weldstation-cover{position:absolute;inset:0;width:100%;height:100%;border:0}
+.weldstation-cover{display:flex;flex-direction:column;gap:8px;justify-content:center;align-items:center;padding:16px;text-align:center;color:#f1eef4}
+.weldstation-cover{background:linear-gradient(140deg,#252e39,#1c2027 70%)}
+.weldstation-symbol{color:#c0b6cf}
+.weldstation-cover strong{font-size:clamp(16px,2.2vw,22px);line-height:1.25;font-weight:630}
+.weldstation-cover p{margin:0;color:#c9c8d0;font-size:12px;line-height:1.5}
+.ws-weldstation a,.ws-weldstation button{display:inline-flex;align-items:center;justify-content:center;gap:5px}
+.ws-weldstation a{color:#6b3b9b;font-size:12px;text-underline-offset:3px;text-decoration:underline}
+.ws-weldstation button{cursor:pointer}
+.weldstation-cover a{color:#ded6f3}
+.weldstation-cover .weldstation-play{border:1px solid #e5dafa;border-radius:6px;color:#352948;background:#f1e9fc;text-decoration:none;font-size:13px;font-weight:650;padding:8px 13px;margin-top:4px}
+.weldstation-cover .weldstation-play:hover{background:white}
+
+.weldstation-toolbar{margin-top:9px;min-height:30px;font-size:12px}
+.weldstation-toolbar>span,.weldstation-toolbar>div{display:flex;align-items:center;gap:6px}
+.weldstation-toolbar i{height:7px;width:7px;border-radius:100%;background:#b1a9ba}
+.weldstation-toolbar i[data-playing=true]{background:#36805c}
+.weldstation-toolbar button,.weldstation-evidence button{border:1px solid #d9cfe4;padding:5px 9px;border-radius:5px;background:white;color:#5b396e;font-size:12px;font-weight:570}
+.weldstation-toolbar button:hover,.weldstation-evidence button:hover{background:#f5f0fa}
+.weldstation-source{flex-wrap:wrap;justify-content:flex-start;gap:3px 12px;margin-top:7px;font-size:11px;color:#77707e}
+.weldstation-cues{border-left:1px solid #e5e0e9;padding-left:15px}
+.weldstation-cues h3,.weldstation-evidence h3{font-size:15px;font-weight:650;margin:0 0 4px}
+.weldstation-cues article{padding:8px 9px;margin:2px 0;border-left:3px solid #e0dbe5}
+.weldstation-cues article[aria-current=step]{background:#f3edf9;border-color:#8054a7}
+.weldstation-cues time{font-size:11px;color:#796884}
+.weldstation-cues h4{font-size:13px;line-height:1.46;font-weight:630;margin:2px 0}
+.weldstation-cues p{margin:0}
+.weldstation-evidence{background:#faf8fc;padding:13px 18px;border-top:1px solid #e8e3ed}
+.weldstation-evidence p{margin:0 0 4px}
+.weldstation-evidence button{white-space:nowrap;padding:8px 11px}
+@media(max-width:770px){.weldstation-grid{grid-template-columns:minmax(0,1fr);gap:12px}.weldstation-cues{padding:0;border:0}.weldstation-cues article{padding:7px 9px}.weldstation-heading,.weldstation-grid,.weldstation-evidence{padding:13px}.weldstation-monitor{min-height:190px}}
+@media(max-width:530px){.weldstation-heading,.weldstation-evidence{align-items:flex-start;flex-direction:column;gap:7px}.weldstation-monitor{min-height:200px}.weldstation-toolbar{gap:5px;flex-wrap:wrap}}
+
+.weldstation-cue-heading{display:flex;gap:8px;align-items:center;justify-content:space-between}.weldstation-cue-heading button{border:0;background:transparent;color:#694892;font-size:11px;padding:2px 4px;text-decoration:underline;text-underline-offset:2px}

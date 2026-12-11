@@ -1,0 +1,72 @@
+[
+  {
+    "id": "rgv-bare-frame",
+    "title": "RGV 裸车架实拍 · 连接板与横撑",
+    "path": "/inspection/prelabels/real-frames/rgv-bare-frame.jpg",
+    "width": 902,
+    "height": 1440,
+    "source": "Wikimedia Commons / Flickr · RGV-M（VJ22）车架",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:RGV_Frame_with_GSXR_shock_(3639725912).jpg",
+    "author": "Andrew Napier",
+    "license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+    "originalId": "RGV Frame with GSXR shock (3639725912).jpg",
+    "annotationOrigin": "EMOO 按可见部位人工标观察点。2592×3872 原图从左上 (378,545) 裁取 1830×2920 后等比缩放至 902×1440。",
+    "visualNote": "RGV 车架在车库支架上，搭有后减振器，整架主体外露。观察点用于说明如何取景、定位和复核。",
+    "mediaKind": "photo",
+    "regions": [
+      {
+        "label": "连接板双孔口（观察点）",
+        "point": "前部连接板",
+        "x": 0.5709534368070953,
+        "y": 0.12430555555555556,
+        "w": 0.15964523281596452,
+        "h": 0.06805555555555555,
+        "note": "连接板上左右两个孔口和各自的亮色边缘均可辨认。斜向拍摄使孔口投影呈椭圆形。"
+      },
+      {
+        "label": "横撑深色带状覆盖（观察点）",
+        "point": "后减振器上方横撑",
+        "x": 0.3902439024390244,
+        "y": 0.36180555555555555,
+        "w": 0.23059866962305986,
+        "h": 0.04722222222222222,
+        "note": "横撑银色表面中央有一段深色带，右侧可见两个圆形紧固位置。现场可复核覆盖物及其下方表面。"
+      }
+    ]
+  },
+  {
+    "id": "frame-welding-bench",
+    "title": "摩托车车架焊接现场 · 管件接合部取景",
+    "path": "/inspection/prelabels/real-frames/frame-welding-bench.jpg",
+    "width": 640,
+    "height": 458,
+    "source": "Wikimedia Commons / Flickr · Welding Motorcycle Frame",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Welding_Motorcycle_Frame_(1025121815).jpg",
+    "author": "Chris Yarzab",
+    "license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+    "originalId": "Welding Motorcycle Frame (1025121815).jpg",
+    "annotationOrigin": "EMOO 按原照片中可见的接合部和开口端人工标注观察点。沿用作者的 640×458 原幅。",
+    "visualNote": "真实手工焊接工位。车架局部被操作者和手套遮挡，选取可辨认的两个部位作为取景示例。",
+    "mediaKind": "photo",
+    "regions": [
+      {
+        "label": "管件交接处（观察点）",
+        "point": "画面右上方斜上管内侧",
+        "x": 0.6953125,
+        "y": 0.29912663755458513,
+        "w": 0.10625,
+        "h": 0.13537117903930132,
+        "note": "斜向上管与下方立管、斜撑的交会处可辨认，深色背景和反光使焊纹细节不清。"
+      },
+      {
+        "label": "朝向镜头的开口端（观察点）",
+        "point": "操作者右侧、车架中部",
+        "x": 0.496875,
+        "y": 0.5786026200873362,
+        "w": 0.09375,
+        "h": 0.13100436681222707,
+        "note": "可见朝向镜头的短筒端面和深色开口。此框定位端部外观，以便在更近的角度复拍。"
+      }
+    ]
+  }
+]

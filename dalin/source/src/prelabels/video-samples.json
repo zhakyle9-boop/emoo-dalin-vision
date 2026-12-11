@@ -1,0 +1,493 @@
+[
+  {
+    "id": "tower-frame-fixture",
+    "title": "裸车架与弯管检具",
+    "shortTitle": "装夹与管件外观",
+    "process": "PQC · 装夹与弯管检具",
+    "related": "assembly-weld",
+    "kind": "official",
+    "mediaKind": "video",
+    "width": 960,
+    "height": 540,
+    "path": "/inspection/prelabels/assembly/weld.jpg",
+    "source": "宁波 Tower Machinery · 官方车架制造录像",
+    "sourceUrl": "https://www.motorcycle-frames.com/Video/index.html",
+    "author": "Ningbo Tower Machinery Co., Ltd. / Tower Industry",
+    "license": "厂方公开原片在线播放，权利归原作者",
+    "originalId": "Tower Industry · Video Introduction",
+    "annotationOrigin": "EMOO 人工选点与核查，分镜内以相邻帧特征跟踪定位；仅标可见工件部位与工艺观察点。",
+    "visualNote": "观察装夹台、成排裸车架和管件支承点；切镜后重新分配目标编号。",
+    "remoteUrl": "https://www.motorcycle-frames.com/cn/Tpl/en-us/Static/images/video.mp4",
+    "startSeconds": 81,
+    "sourceStart": 81,
+    "sourceEnd": 96,
+    "sourceTime": "01:21–01:36",
+    "trackKind": "observation",
+    "regions": [
+      {
+        "label": "翻转夹台压紧区",
+        "point": "夹台定位工装",
+        "note": "红色焊接围帘前的夹台转动，夹紧机构和台面接触位置可见。",
+        "kind": "observation",
+        "x": 0.38333333333333336,
+        "y": 0.3296296296296296,
+        "w": 0.09583333333333334,
+        "h": 0.24074074074074073
+      },
+      {
+        "label": "下侧板圆孔",
+        "point": "银灰色裸架下侧板",
+        "note": "侧板圆孔的环形孔缘清楚可见，沿货架移动时跟随同一只孔。",
+        "kind": "observation",
+        "x": 0.5875,
+        "y": 0.7592592592592593,
+        "w": 0.07083333333333333,
+        "h": 0.11851851851851852
+      },
+      {
+        "label": "下弯管连接段",
+        "point": "下部弯管与侧板",
+        "note": "从侧面观察圆管弧段过渡到下部侧板的外形。",
+        "kind": "observation",
+        "x": 0.34791666666666665,
+        "y": 0.5666666666666667,
+        "w": 0.10416666666666667,
+        "h": 0.1814814814814815
+      },
+      {
+        "label": "上横管端部",
+        "point": "下一视野的上横管",
+        "note": "相机经过料架，可见另一车架横向圆管的端部轮廓。",
+        "kind": "observation",
+        "x": 0.6395833333333333,
+        "y": 0.29259259259259257,
+        "w": 0.09166666666666666,
+        "h": 0.11481481481481481
+      },
+      {
+        "label": "弯管与检具贴合段",
+        "point": "弯管检具",
+        "note": "工人用手扶稳弯管，检具支承块贴近管件外轮廓。",
+        "kind": "observation",
+        "x": 0.3729166666666667,
+        "y": 0.3888888888888889,
+        "w": 0.21458333333333332,
+        "h": 0.17777777777777778
+      },
+      {
+        "label": "管端截面",
+        "point": "弯管端部",
+        "note": "近景中可见管端圆弧与检具止挡的相对位置。",
+        "kind": "observation",
+        "x": 0.5104166666666666,
+        "y": 0.562962962962963,
+        "w": 0.15416666666666667,
+        "h": 0.17407407407407408
+      },
+      {
+        "label": "检具定位销",
+        "point": "孔位检具",
+        "note": "手持定位销向检具孔靠近，记录销杆与孔口的观察位置。",
+        "kind": "observation",
+        "x": 0.5020833333333333,
+        "y": 0.37777777777777777,
+        "w": 0.08958333333333333,
+        "h": 0.21851851851851853
+      }
+    ],
+    "previewSeconds": 1.75
+  },
+  {
+    "id": "tower-frame-gauging",
+    "title": "车架接头与测量工位",
+    "shortTitle": "量具与安装耳",
+    "process": "PQC 车架和弯管量检",
+    "related": "assembly-handling",
+    "kind": "official",
+    "mediaKind": "video",
+    "width": 960,
+    "height": 540,
+    "path": "/inspection/prelabels/assembly/handling.jpg",
+    "source": "宁波 Tower Machinery · 官方车架制造录像",
+    "sourceUrl": "https://www.motorcycle-frames.com/Video/index.html",
+    "author": "Ningbo Tower Machinery Co., Ltd. / Tower Industry",
+    "license": "厂方公开原片在线播放，权利归原作者",
+    "originalId": "Tower Industry · Video Introduction",
+    "annotationOrigin": "EMOO 人工选点与核查，分镜内以相邻帧特征跟踪定位；仅标可见工件部位与工艺观察点。",
+    "visualNote": "定位端部支耳、测头和卡尺量爪接触管件的位置。画面未给出可核验的尺寸读数。",
+    "remoteUrl": "https://www.motorcycle-frames.com/cn/Tpl/en-us/Static/images/video.mp4",
+    "startSeconds": 96,
+    "sourceStart": 96,
+    "sourceEnd": 111,
+    "sourceTime": "01:36–01:51",
+    "trackKind": "observation",
+    "regions": [
+      {
+        "label": "夹持定位部位",
+        "point": "车架上部与检具",
+        "note": "绿色管线所在工装旁可见夹持块和框架上部连接位置。",
+        "kind": "observation",
+        "x": 0.5979166666666667,
+        "y": 0.2518518518518518,
+        "w": 0.11666666666666667,
+        "h": 0.14814814814814814
+      },
+      {
+        "label": "裸架斜梁段",
+        "point": "主架斜梁",
+        "note": "轮廓清楚的银灰色梁段处于测量工位，检测臂从其上方经过。",
+        "kind": "observation",
+        "x": 0.17083333333333334,
+        "y": 0.4925925925925926,
+        "w": 0.2916666666666667,
+        "h": 0.23333333333333334
+      },
+      {
+        "label": "带孔安装耳",
+        "point": "车架端部支耳",
+        "note": "近景中可见凸起耳片的一处黑色圆孔及其周边边缘。",
+        "kind": "observation",
+        "x": 0.3770833333333333,
+        "y": 0.1925925925925926,
+        "w": 0.125,
+        "h": 0.15555555555555556
+      },
+      {
+        "label": "测头靠近支架处",
+        "point": "支架边沿与测头",
+        "note": "手持测头靠近端部支架下边沿，可观察探针与工件的位置关系。",
+        "kind": "observation",
+        "x": 0.5854166666666667,
+        "y": 0.3074074074074074,
+        "w": 0.09583333333333334,
+        "h": 0.2111111111111111
+      },
+      {
+        "label": "卡尺量爪与管件",
+        "point": "弯管测量位置",
+        "note": "卡尺量爪贴近管件外侧，录像可以辨认量爪与管件，刻度读数无法确认。",
+        "kind": "observation",
+        "x": 0.4979166666666667,
+        "y": 0.36666666666666664,
+        "w": 0.19166666666666668,
+        "h": 0.17777777777777778
+      },
+      {
+        "label": "检具孔口与插销",
+        "point": "检具板定位孔",
+        "note": "蓝色系绳旁的绿色定位销插入检具板的圆孔，按此独立镜头记录。",
+        "kind": "observation",
+        "x": 0.64375,
+        "y": 0.34814814814814815,
+        "w": 0.058333333333333334,
+        "h": 0.15555555555555556
+      },
+      {
+        "label": "检具插销位置",
+        "point": "零件定位处",
+        "note": "绿色手柄的销杆进入检具上的小孔，工人扶住相邻零件。",
+        "kind": "observation",
+        "x": 0.5104166666666666,
+        "y": 0.3148148148148148,
+        "w": 0.07083333333333333,
+        "h": 0.2
+      }
+    ],
+    "previewSeconds": 0.4
+  },
+  {
+    "id": "tower-frame-racks",
+    "title": "成排裸车架外观",
+    "shortTitle": "成品架与孔口",
+    "process": "OQC 裸架成品外观参考",
+    "related": "assembly-finish",
+    "kind": "official",
+    "mediaKind": "video",
+    "width": 960,
+    "height": 540,
+    "path": "/inspection/prelabels/assembly/finish.jpg",
+    "source": "宁波 Tower Machinery · 官方车架制造录像",
+    "sourceUrl": "https://www.motorcycle-frames.com/Video/index.html",
+    "author": "Ningbo Tower Machinery Co., Ltd. / Tower Industry",
+    "license": "厂方公开原片在线播放，权利归原作者",
+    "originalId": "Tower Industry · Video Introduction",
+    "annotationOrigin": "EMOO 人工选点与核查，分镜内以相邻帧特征跟踪定位；仅标可见工件部位与工艺观察点。",
+    "visualNote": "观察转向头管、侧板孔口和架间遮挡；重叠的车架按可辨部位标记。",
+    "remoteUrl": "https://www.motorcycle-frames.com/cn/Tpl/en-us/Static/images/video.mp4",
+    "startSeconds": 121,
+    "sourceStart": 121,
+    "sourceEnd": 136,
+    "sourceTime": "02:01–02:16",
+    "trackKind": "observation",
+    "regions": [
+      {
+        "label": "侧板端部与孔口",
+        "point": "另一前景侧板",
+        "note": "深色车架侧板端部可见孔口和金属板轮廓。",
+        "kind": "observation",
+        "x": 0.7979166666666667,
+        "y": 0.5074074074074074,
+        "w": 0.09166666666666666,
+        "h": 0.14074074074074075
+      },
+      {
+        "label": "横管端面",
+        "point": "深色车架横向管端",
+        "note": "光线沿圆柱外壁形成亮带，端面中央的圆形结构清楚可见。",
+        "kind": "observation",
+        "x": 0.5041666666666667,
+        "y": 0.34814814814814815,
+        "w": 0.07916666666666666,
+        "h": 0.15185185185185185
+      },
+      {
+        "label": "下侧板孔缘",
+        "point": "深色车架下侧连接板",
+        "note": "在另一视角观察侧板上的孔口与相邻的深色表面。",
+        "kind": "observation",
+        "x": 0.03958333333333333,
+        "y": 0.5962962962962963,
+        "w": 0.07916666666666666,
+        "h": 0.1259259259259259
+      },
+      {
+        "label": "头管开口",
+        "point": "银灰裸架的前端头管",
+        "note": "蓝色料架旁，朝向镜头的头管形成暗色开口。",
+        "kind": "observation",
+        "x": 0.6416666666666667,
+        "y": 0.36666666666666664,
+        "w": 0.0625,
+        "h": 0.1
+      },
+      {
+        "label": "下梁与连接板",
+        "point": "深色车架下部弧梁",
+        "note": "下部弧梁过渡到侧板，板上的孔口及周边深色表面可以并排观察。",
+        "kind": "observation",
+        "x": 0.39375,
+        "y": 0.7111111111111111,
+        "w": 0.14791666666666667,
+        "h": 0.16666666666666666
+      },
+      {
+        "label": "银灰侧板大孔",
+        "point": "银灰裸架侧向安装孔",
+        "note": "对向料架的近景中，银灰侧板的大圆孔与金属孔缘可见。",
+        "kind": "observation",
+        "x": 0.89375,
+        "y": 0.5296296296296297,
+        "w": 0.08333333333333333,
+        "h": 0.15925925925925927
+      },
+      {
+        "label": "上部连接板",
+        "point": "另一排深色车架",
+        "note": "正面观察深色车架上端的平板与两侧斜管的相对位置。",
+        "kind": "observation",
+        "x": 0.29583333333333334,
+        "y": 0.17407407407407408,
+        "w": 0.13541666666666666,
+        "h": 0.14814814814814814
+      }
+    ],
+    "previewSeconds": 0.85
+  },
+  {
+    "id": "stream-assembly-weld",
+    "title": "整架焊后 · 焊道外观中断与飞溅样颗粒 · 模拟取景演练",
+    "shortTitle": "焊后焊接外观",
+    "process": "PQC · 焊后外观",
+    "related": "assembly-weld",
+    "path": "/inspection/streams/stream-assembly-weld.jpg",
+    "width": 960,
+    "height": 540,
+    "source": "AI 工件样张模拟取景",
+    "sourceUrl": "",
+    "author": "EMOO",
+    "license": "AI 生成演示素材",
+    "originalId": "assembly-weld",
+    "annotationOrigin": "样张人工预标注，按取景坐标逐帧映射。",
+    "mediaKind": "video",
+    "kind": "simulation",
+    "sourceTime": "00:00–00:15",
+    "visualNote": "头管加强板的焊纹在框 01 内间断。斜主管靠近支座的管壁上，框 02 内可见成簇的金属色颗粒。",
+    "checkpoints": [
+      {
+        "name": "头管加强板接头",
+        "category": "焊接外观"
+      },
+      {
+        "name": "斜主管支座焊接邻面",
+        "category": "焊接外观"
+      },
+      {
+        "name": "下部安装耳孔口",
+        "category": "安装耳外观"
+      }
+    ],
+    "regions": [
+      {
+        "label": "焊道外观中断",
+        "x": 0.6770833333333334,
+        "y": 0.2,
+        "w": 0.035416666666666666,
+        "h": 0.027777777777777776,
+        "note": "头管加强板上沿，两段凸起的银灰色焊纹之间露出一段狭长的深色接合线，两端的焊纹端头均可见。",
+        "point": "头管加强板接头"
+      },
+      {
+        "label": "附着颗粒（飞溅样）",
+        "x": 0.5572916666666666,
+        "y": 0.4703703703703704,
+        "w": 0.034375,
+        "h": 0.06481481481481481,
+        "note": "右侧斜管中段的小支座上方，一簇大小不一的金属色颗粒附着在朝向镜头的管壁，较大的圆粒旁边散布细小亮点。",
+        "point": "斜主管支座焊接邻面"
+      }
+    ]
+  },
+  {
+    "id": "stream-assembly-handling",
+    "title": "整架搬运外观 · 安装耳孔缘与下斜主管 · 模拟取景演练",
+    "shortTitle": "转序安装耳与管壁",
+    "process": "PQC · 转序外观",
+    "related": "assembly-handling",
+    "path": "/inspection/streams/stream-assembly-handling.jpg",
+    "width": 960,
+    "height": 540,
+    "source": "AI 工件样张模拟取景",
+    "sourceUrl": "",
+    "author": "EMOO",
+    "license": "AI 生成演示素材",
+    "originalId": "assembly-handling",
+    "annotationOrigin": "样张人工预标注，按取景坐标逐帧映射。",
+    "mediaKind": "video",
+    "kind": "simulation",
+    "sourceTime": "00:00–00:15",
+    "visualNote": "依据提供的车架外形参考生成。工位照展示完整车架及两处外观异常，折痕深度和管壁完整性需要实物复查。",
+    "checkpoints": [
+      {
+        "name": "下部安装耳孔口",
+        "category": "安装耳外观"
+      },
+      {
+        "name": "下斜主管中段",
+        "category": "管壁外观"
+      },
+      {
+        "name": "头管加强板接头",
+        "category": "焊接外观"
+      }
+    ],
+    "regions": [
+      {
+        "label": "安装耳孔口局部翻折",
+        "x": 0.221875,
+        "y": 0.8814814814814815,
+        "w": 0.029166666666666667,
+        "h": 0.05555555555555555,
+        "note": "左下安装耳的圆孔下缘伸出一片不规则的薄金属，翘边与圆孔的其余边缘可区分。",
+        "point": "下部安装耳孔口"
+      },
+      {
+        "label": "斜主管局部弧形折痕",
+        "x": 0.5979166666666667,
+        "y": 0.46111111111111114,
+        "w": 0.04583333333333333,
+        "h": 0.05185185185185185,
+        "note": "右侧下斜主管中段有一道弧形暗痕，两侧高光错开，局部曲面发生改变。由外观只标记可见折痕。",
+        "point": "下斜主管中段"
+      }
+    ]
+  },
+  {
+    "id": "stream-assembly-finish",
+    "title": "涂后整架 · 漆面磕落与擦痕 · 模拟取景演练",
+    "shortTitle": "涂后车架漆面",
+    "process": "OQC · 涂后外观",
+    "related": "assembly-finish",
+    "path": "/inspection/streams/stream-assembly-finish.jpg",
+    "width": 960,
+    "height": 540,
+    "source": "AI 工件样张模拟取景",
+    "sourceUrl": "",
+    "author": "EMOO",
+    "license": "AI 生成演示素材",
+    "originalId": "assembly-finish",
+    "annotationOrigin": "样张人工预标注，按取景坐标逐帧映射。",
+    "mediaKind": "video",
+    "kind": "simulation",
+    "sourceTime": "00:00–00:15",
+    "visualNote": "同一张完整车架照片上，分别观察前部头管加强板和下部托架外侧。",
+    "checkpoints": [
+      {
+        "name": "头管下方加强板外面",
+        "category": "涂层外观"
+      },
+      {
+        "name": "下部托架外侧边",
+        "category": "涂层外观"
+      }
+    ],
+    "regions": [
+      {
+        "point": "头管下方加强板外面",
+        "label": "涂层局部磕落",
+        "note": "右上加强板平面有一块银灰色裸露区，边缘呈不规则锯齿，与连续黑色涂层分界清楚。",
+        "x": 0.7447916666666666,
+        "y": 0.22962962962962963,
+        "w": 0.040625,
+        "h": 0.06111111111111111
+      },
+      {
+        "point": "下部托架外侧边",
+        "label": "并行条状擦痕",
+        "note": "下托架靠近支撑垫的位置有两条斜向浅色擦痕，局限于短段，与上方管壁连续的反光带分开。",
+        "x": 0.4125,
+        "y": 0.8462962962962963,
+        "w": 0.05625,
+        "h": 0.046296296296296294
+      }
+    ]
+  },
+  {
+    "id": "stream-assembly-control",
+    "title": "完整裸车架 · 外观对照样张 · 模拟取景演练",
+    "shortTitle": "裸架外观对照",
+    "process": "PQC · 裸架外观对照",
+    "related": "assembly-control",
+    "path": "/inspection/streams/stream-assembly-control.jpg",
+    "width": 960,
+    "height": 540,
+    "source": "AI 工件样张模拟取景",
+    "sourceUrl": "",
+    "author": "EMOO",
+    "license": "AI 生成演示素材",
+    "originalId": "assembly-control",
+    "annotationOrigin": "样张人工预标注，按取景坐标逐帧映射。",
+    "mediaKind": "video",
+    "kind": "simulation",
+    "sourceTime": "00:00–00:15",
+    "visualNote": "本张对照图的头管接头、下部横管焊缝、安装耳孔口和下斜主管均未预标外观异常。",
+    "checkpoints": [
+      {
+        "name": "头管加强板接头",
+        "category": "焊接外观"
+      },
+      {
+        "name": "下部横管连接焊缝",
+        "category": "焊接外观"
+      },
+      {
+        "name": "下部安装耳孔口",
+        "category": "安装耳外观"
+      },
+      {
+        "name": "下斜主管中段",
+        "category": "管壁外观"
+      }
+    ],
+    "regions": []
+  }
+]

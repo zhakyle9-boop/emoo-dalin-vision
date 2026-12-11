@@ -1,0 +1,48 @@
+[
+  {
+    "id": "assembly-finish",
+    "title": "涂后整架 · 漆面磕落与擦痕",
+    "path": "/inspection/prelabels/assembly/finish.jpg",
+    "width": 1536,
+    "height": 1024,
+    "mediaKind": "generated",
+    "source": "EMOO · 整架工作台生成样张",
+    "sourceUrl": "",
+    "author": "EMOO",
+    "license": "AI 生成演示素材",
+    "originalId": "AF-03",
+    "annotationOrigin": "依据用户提供的车架外形生成，EMOO 按成图人工预标注。",
+    "visualNote": "同一张完整车架照片上，分别观察前部头管加强板和下部托架外侧。",
+    "prompt": "Use case: photorealistic-natural. Create a single horizontal high-resolution photographic QA sample for a complete motorcycle main frame on a real manufacturing inspection bench. The provided photo is a strict reference for the identity, topology, proportion and three-quarter side viewing angle of the complete object. Preserve its entire silhouette and every main tube and mounting-tab configuration: inclined open steering head tube upper right, straight high backbone, two rear loop rails at left, a diagonal down tube from the steering neck and double lower cradle tubes with mounts. Coat this SAME bare chassis in an ordinary satin charcoal-black factory finish. Show the ENTIRE main frame with each extremity visible and a thin margin. The frame fills about 87% of the photograph; its orientation still reads exactly like the supplied photo. Floor-level or waist-high real factory bench below, two simple padded chocks making physical contact and supporting the lower frame, neutral old grey steel benchtop, soft out-of-focus workshop wall. No engine, wheels, swingarm or fork, no people, no posters or writing, no inset panels or illustrated graphics. An unglamorous shop-floor documentation photo under ordinary white fluorescent lights, tactile metal and light machining wear, documentary sharpness from front to back, no cinematic CG effects. Make two unambiguous small local surface flaws visible in separate well-lit regions in this SAME full-frame photograph: 1) one irregular patch of chipped paint with a crisp ragged black perimeter exposing silver steel on the broad gusset below the steering neck; 2) a narrow elongated shallow double abrasion with a visible pale trail on the outward-facing middle surface of the left lower cradle tube. The scratch trail is localized and distinguishable from an edge highlight. Preserve the integrity and weld geometry of the frame. No labels, arrows, borders, lettering, logos, or watermarks. One frame only. Output landscape 3:2.",
+    "regions": [
+      {
+        "point": "头管下方加强板外面",
+        "label": "涂层局部磕落",
+        "note": "右上加强板平面有一块银灰色裸露区，边缘呈不规则锯齿，与连续黑色涂层分界清楚。",
+        "x": 0.7897135416666666,
+        "y": 0.23046875,
+        "w": 0.048177083333333336,
+        "h": 0.0595703125
+      },
+      {
+        "point": "下部托架外侧边",
+        "label": "并行条状擦痕",
+        "note": "下托架靠近支撑垫的位置有两条斜向浅色擦痕，局限于短段，与上方管壁连续的反光带分开。",
+        "x": 0.3958333333333333,
+        "y": 0.845703125,
+        "w": 0.06705729166666667,
+        "h": 0.046875
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "头管下方加强板外面",
+        "category": "涂层外观"
+      },
+      {
+        "name": "下部托架外侧边",
+        "category": "涂层外观"
+      }
+    ]
+  }
+]

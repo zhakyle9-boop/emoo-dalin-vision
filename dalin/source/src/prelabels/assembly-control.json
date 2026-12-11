@@ -1,0 +1,37 @@
+[
+  {
+    "id": "assembly-control",
+    "title": "完整裸车架 · 外观对照样张",
+    "path": "/inspection/prelabels/assembly/control.jpg",
+    "width": 1536,
+    "height": 1024,
+    "mediaKind": "generated",
+    "prompt": "Photorealistic-natural, ordinary documentary inspection photograph of a complete bare motorcycle frame resting on two low steel supports on an indoor factory staging workbench. Use the single user-supplied reference image as the strict master for this exact silver-grey steel-tube chassis model and viewpoint. Copy its silhouette, number of tubes, brackets, gussets, major landmarks and open voids; keep the head tube visible at the far upper right, upper backbone across the upper half, long diagonal below it, arched rear tubes toward the left and the low open cradle and round pivot near lower left. Match the same three-quarter orientation and show every extremity with a modest clear border (about 7%). The coherent one-piece frame fills the large majority of the landscape 3:2 photo. This is the visual comparison example: all visible joining seams have plausible continuous, uniform fabrication weld beads following the actual contact edges, with modest natural heat tint; all installation ears that have a hole have a smooth round complete rim and intact outer edges; the unpainted tubing has a smooth undamaged profile and ordinary neutral mill finish. No torn metal, no dents, no notches, no large scratches, no spatter or conspicuous blemishes. No wheels, engine, plastic trim, logos, people or labels. A normally used grey steel bench with light scuffing under the frame, matte green cabinets and soft industrial wall in the background; documentary image, good diffuse neutral workshop light that shows the metal, all frame tubing and joints in focus. No graphics, words, annotation boxes or arrows, no dramatic ad styling, not a 3D render.",
+    "source": "EMOO · AI 生成工厂场景",
+    "sourceUrl": "",
+    "author": "EMOO",
+    "license": "AI 生成演示素材",
+    "originalId": "assembly-control",
+    "annotationOrigin": "EMOO 人工复核，本图未预标异常",
+    "visualNote": "本张对照图的头管接头、下部横管焊缝、安装耳孔口和下斜主管均未预标外观异常。",
+    "regions": [],
+    "checkpoints": [
+      {
+        "name": "头管加强板接头",
+        "category": "焊接外观"
+      },
+      {
+        "name": "下部横管连接焊缝",
+        "category": "焊接外观"
+      },
+      {
+        "name": "下部安装耳孔口",
+        "category": "安装耳外观"
+      },
+      {
+        "name": "下斜主管中段",
+        "category": "管壁外观"
+      }
+    ]
+  }
+]

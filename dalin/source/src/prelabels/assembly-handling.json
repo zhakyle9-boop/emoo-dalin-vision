@@ -1,0 +1,52 @@
+[
+  {
+    "id": "assembly-handling",
+    "title": "整架搬运外观 · 安装耳孔缘与下斜主管",
+    "path": "/inspection/prelabels/assembly/handling.jpg",
+    "width": 1536,
+    "height": 1024,
+    "mediaKind": "generated",
+    "prompt": "Use case: photorealistic-natural. Use the single user's reference image as the strict physical design and visual pose reference. Photograph the same design of raw unpainted silver-grey welded steel motorcycle MAIN FRAME, with plausible workshop wear. Match the reference silhouette and tube network, exact viewing side and angle: steering head tube pointing up and right at the far upper right, its open top visible, main backbone running leftward across the upper half, one long descending front diagonal, the arched twin tubing toward the lower left, and the compact lower cradle, pivots and mounting ears as shown. Keep the reference's distinctive open spaces between tubes. Recreate it as one physically real full frame laid in this same three-quarter orientation in a plain, low unobtrusive support on a scuffed steel parts staging bench at a normal motorcycle fabrication workshop. Do not add wheels, stand, engine or accessories. All frame extremities and head tube are in frame, 7% border, the frame fills about 86% of a landscape 3:2 frame. The actual welds and silver metal surfaces have neutral realistic detail. It is a worn workshop sample with TWO visible handling defects, far apart and readable from the full-frame viewpoint: (1) one existing foreground lower mounting lug with a drilled circular bolt hole has a pronounced small torn lip at its exposed hole rim; show a native metal flap bent outward, torn jagged edge and the dark opening behind it. Keep the bracket shape and the round rest of the hole recognizable. (2) on the FRONT-FACING surface of the long descending diagonal STEEL TUBE that slopes from the steering head at upper right to lower center, near mid-span, show a short localized physical dent, a shallow transverse inward crease with an irregular oval depression the width of half the tube and a distorted highlight. The second damage is well away from any joint, clamp or weld. Light from the left reveals both defects without arrows. Both defects must be discernible, not a perspective judgment, avoid general scratches all over. Frame is in sharp focus throughout; matt greys, blurred industrial wall with muted workshop cabinets in rear, natural shop daylight. Technician's record photo with visual clarity, no polished advertising, no annotations, labels, text, graphics, or render-style smoothness.",
+    "source": "EMOO · AI 生成工厂场景",
+    "sourceUrl": "",
+    "author": "EMOO",
+    "license": "AI 生成演示素材",
+    "originalId": "assembly-handling",
+    "annotationOrigin": "EMOO 人工预标注",
+    "visualNote": "依据提供的车架外形参考生成。工位照展示完整车架及两处外观异常，折痕深度和管壁完整性需要实物复查。",
+    "regions": [
+      {
+        "label": "安装耳孔口局部翻折",
+        "x": 0.16992188,
+        "y": 0.88085938,
+        "w": 0.03450521,
+        "h": 0.05664063,
+        "note": "左下安装耳的圆孔下缘伸出一片不规则的薄金属，翘边与圆孔的其余边缘可区分。",
+        "point": "下部安装耳孔口"
+      },
+      {
+        "label": "斜主管局部弧形折痕",
+        "x": 0.61588542,
+        "y": 0.4609375,
+        "w": 0.0546875,
+        "h": 0.05273438,
+        "note": "右侧下斜主管中段有一道弧形暗痕，两侧高光错开，局部曲面发生改变。由外观只标记可见折痕。",
+        "point": "下斜主管中段"
+      }
+    ],
+    "checkpoints": [
+      {
+        "name": "下部安装耳孔口",
+        "category": "安装耳外观"
+      },
+      {
+        "name": "下斜主管中段",
+        "category": "管壁外观"
+      },
+      {
+        "name": "头管加强板接头",
+        "category": "焊接外观"
+      }
+    ]
+  }
+]

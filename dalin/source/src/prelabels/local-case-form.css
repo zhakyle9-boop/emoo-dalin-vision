@@ -1,0 +1,27 @@
+.lc-form {color-scheme:light;box-sizing:border-box;min-width:0;margin:0 0 14px;padding:16px 18px;background:#fff;color:#332b3c;border:1px solid #dfd8e6;border-radius:12px;font-family:inherit;}
+.lc-form * {box-sizing:border-box}
+.lc-form h2 {margin:0;color:#302538;font-size:18px;line-height:1.45}
+.lc-form p {margin:4px 0;color:#605568;font-size:13px;line-height:1.6}
+.lc-form .lc-fields {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:10px;align-items:end;margin-top:13px}
+.lc-fields > div {min-width:0}
+.lc-form label {display:flex;align-items:center;gap:5px;margin-bottom:4px;color:#46384f;font-size:13px;font-weight:600}
+.lc-form svg {width:16px;height:16px;flex:none}
+.lc-form input[type=file] {width:100%;min-width:0;padding:4px;border:1px solid #bdb1c6;border-radius:6px;background:#fff;color:#473a51;font-family:inherit;font-size:13px;line-height:1.45}
+.lc-form input::file-selector-button {margin-right:8px;padding:5px 7px;border:0;border-radius:3px;background:#f0eaf5;color:#503565;font-size:12px;cursor:pointer}
+.lc-form .lc-load {min-height:38px;padding:7px 14px;border:1px solid #64349e;border-radius:6px;background:#64349e;color:#fff;font:inherit;font-size:13px;font-weight:650;cursor:pointer}
+.lc-form .lc-load:disabled {border-color:#dcd5e1;background:#eeeaf1;color:#655d6d;cursor:default}
+.lc-form .lc-limits {margin-top:7px;font-size:12px}
+.lc-form .lc-state,.lc-form .lc-error {margin:8px 0;font-weight:600}
+.lc-form .lc-state {color:#4d366d}.lc-form .lc-error {color:#8b3420}
+.lc-examples {display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:9px}
+.lc-examples button,.lc-examples a {display:inline-flex;align-items:center;gap:5px;min-height:32px;margin:0;padding:0;border:0;background:transparent;color:#64349e;font:inherit;font-size:13px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.lc-form details {margin-top:7px;border-top:1px solid #ebe6ef;padding-top:8px}
+.lc-form summary {width:fit-content;padding:3px 0;color:#4c4056;font-size:13px;cursor:pointer}
+.lc-form details>div {padding:2px 0}
+.lc-form code {padding:1px 3px;border-radius:3px;background:#f1edf4;color:#46374e;font-size:12px}
+.lc-form :is(button,a,input,summary):focus-visible {outline:3px solid #8053b2;outline-offset:2px}
+@media(max-width:650px){
+  .lc-form {padding:12px}
+  .lc-form .lc-fields {grid-template-columns:minmax(0,1fr)}
+  .lc-form .lc-load {justify-self:start}
+}
